@@ -1,4 +1,4 @@
-FROM golang:1.27.5-alpine3.23 AS build
+FROM golang:1.27.5-alpine3.25 AS build
 WORKDIR /src
 COPY go.mod ./
 COPY *.go ./
